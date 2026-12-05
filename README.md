@@ -1,4 +1,4 @@
-Note: GHEC is currently incompatible with Cascadeur 2026.3.1. Development is focused on other projects, and compatibility will be addressed when time permits.
+⚠️Note: GHEC is currently incompatible with Cascadeur 2026.3.1. Development is focused on other projects, and compatibility will be addressed when time permits.
  
  ## Download the Latest Version
 

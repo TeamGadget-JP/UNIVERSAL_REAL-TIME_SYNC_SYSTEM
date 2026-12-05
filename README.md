@@ -1,3 +1,5 @@
+Note: GHEC is currently incompatible with Cascadeur 2026.3.1. Development is focused on other projects, and compatibility will be addressed when time permits.
+ 
  ## Download the Latest Version
 
  [Go to Releases](https://github.com/TeamGadget-JP/UNIVERSAL_REAL-TIME_SYNC_SYSTEM/releases)

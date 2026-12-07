@@ -21,8 +21,8 @@ Godot   ワークフローなら GHEC(Cascadeur) + G-HUB + GHEG(Godot)\
     **インストール方法:** ⚠️ **解凍しないでください。** `.zip` ファイルをダウンロードし、BlenderのAdd-on / Extension設定からそのままインストールしてください。
 
 ## ゲームエンジン / DCCツール Plugin（解凍が必要）
-*   **[GHEC v1.1.0](https://github.com/TeamGadget-JP/UNIVERSAL_REAL-TIME_SYNC_SYSTEM/releases/download/ghec-v1.1.0/GHEC_v1.1.0_Windows_x64.zip)**  
-    Cascadeur 2026.2用Endpointです。  
+*   **[GHEC v1.1.1](https://github.com/TeamGadget-JP/UNIVERSAL_REAL-TIME_SYNC_SYSTEM/releases/download/ghec-v1.1.1/GHEC_v1.1.1_Windows_x64.zip)**  
+    Cascadeur 2026.3以降（Python 3.14）用Endpointです。Cascadeur 2026.2では [GHEC v1.1.0](https://github.com/TeamGadget-JP/UNIVERSAL_REAL-TIME_SYNC_SYSTEM/releases/download/ghec-v1.1.0/GHEC_v1.1.0_Windows_x64.zip) を使用してください。  
     **インストール方法:** ファイルを解凍し、指定されたプラグインディレクトリへ手動で配置してください。
 *   **[GHEU v1.0.1](https://github.com/TeamGadget-JP/UNIVERSAL_REAL-TIME_SYNC_SYSTEM/releases/download/gheu-v1.0.1/GHEU_v1.0.1_6.3LTS.unitypackage)**  
     Unity 6.3 LTS用Endpointです。  

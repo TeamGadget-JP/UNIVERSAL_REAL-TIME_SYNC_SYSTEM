@@ -1,4 +1,4 @@
-⚠️Note: GHEC is currently incompatible with Cascadeur 2026.3.1. Development is focused on other projects, and compatibility will be addressed when time permits.
+✅ GHEC v1.1.1 supports Cascadeur 2026.3 (Python 3.14). For Cascadeur 2026.2, use GHEC v1.1.0.
  
  ## Download the Latest Version
 
@@ -27,8 +27,8 @@
 
  ## Game Engine / DCC Tool Plugins (Extraction Required)
 
- * **[GHEC v1.1.0](https://github.com/TeamGadget-JP/UNIVERSAL_REAL-TIME_SYNC_SYSTEM/releases/download/ghec-v1.1.0/GHEC_v1.1.0_Windows_x64.zip)**  
-   Endpoint for Cascadeur 2026.2.  
+ * **[GHEC v1.1.1](https://github.com/TeamGadget-JP/UNIVERSAL_REAL-TIME_SYNC_SYSTEM/releases/download/ghec-v1.1.1/GHEC_v1.1.1_Windows_x64.zip)**  
+   Endpoint for Cascadeur 2026.3 or later (Python 3.14). For Cascadeur 2026.2, use [GHEC v1.1.0](https://github.com/TeamGadget-JP/UNIVERSAL_REAL-TIME_SYNC_SYSTEM/releases/download/ghec-v1.1.0/GHEC_v1.1.0_Windows_x64.zip).  
    **How to install:** Extract the ZIP file and manually place the folder in the designated plugin directory.
 
  * **[GHEU v1.0.1](https://github.com/TeamGadget-JP/UNIVERSAL_REAL-TIME_SYNC_SYSTEM/releases/download/gheu-v1.0.1/GHEU_v1.0.1_6.3LTS.unitypackage)**  

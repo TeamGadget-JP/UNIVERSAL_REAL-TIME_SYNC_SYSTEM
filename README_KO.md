@@ -25,8 +25,8 @@
 
  ## 게임 엔진 / DCC 도구 플러그인 (압축 해제 필요)
 
- * **[GHEC v1.1.0](https://github.com/TeamGadget-JP/UNIVERSAL_REAL-TIME_SYNC_SYSTEM/releases/download/ghec-v1.1.0/GHEC_v1.1.0_Windows_x64.zip)**  
-   Cascadeur 2026.2용 엔드포인트입니다.  
+ * **[GHEC v1.1.1](https://github.com/TeamGadget-JP/UNIVERSAL_REAL-TIME_SYNC_SYSTEM/releases/download/ghec-v1.1.1/GHEC_v1.1.1_Windows_x64.zip)**  
+   Cascadeur 2026.3 이상(Python 3.14)용 엔드포인트입니다. Cascadeur 2026.2에서는 [GHEC v1.1.0](https://github.com/TeamGadget-JP/UNIVERSAL_REAL-TIME_SYNC_SYSTEM/releases/download/ghec-v1.1.0/GHEC_v1.1.0_Windows_x64.zip) 를 사용하세요.  
    **설치 방법:** ZIP 파일의 압축을 해제한 후 지정된 플러그인 디렉터리에 폴더를 수동으로 배치하세요.
 
  * **[GHEU v1.0.1](https://github.com/TeamGadget-JP/UNIVERSAL_REAL-TIME_SYNC_SYSTEM/releases/download/gheu-v1.0.1/GHEU_v1.0.1_6.3LTS.unitypackage)**  

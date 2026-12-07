@@ -1,3 +1,5 @@
+✅ GHEC v1.1.1 で Cascadeur 2026.3（Python 3.14）に対応しました。Cascadeur 2026.2 では GHEC v1.1.0 を使用してください。
+
 ## 最新版のダウンロード
 
 [リリースはこちら](https://github.com/TeamGadget-JP/UNIVERSAL_REAL-TIME_SYNC_SYSTEM/releases)
